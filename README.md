@@ -21,3 +21,9 @@ I am an enthusiastic frontend developer in progress, guided by curiosity and the
 - 🔭 I’m currently working on my final API project.
 
 Thanks for stopping by!
+
+##  Fun Fact
+
+I can play mobile games using my 4 fingers!
+
+‹p align=center›Thanks for stopping by! </p>
