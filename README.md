@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Kent Xylle Ryz J. Romarate! 👋
 
-<!--
-**Romarate18/Romarate18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an enthusiastic frontend developer in progress, guided by curiosity and the desire to build solutions that truly matter. Learning the fundamentals of HTML, CSS, and JavaScript has opened my eyes to how design and functionality come together to shape meaningful digital experiences. I enjoy creating clean and accessible interfaces—projects that are not only visually appealing, but also easy and comfortable for people to use.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+## 🚀 About Me
+- 🔭 I'm currently pursuing my Bachelor's Degree in Information Technology at Xavier University - Ateneo de Cagayan.
+- 🌱 I’m currently learning Full Stack Web Development and API creation.
 - 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me: <20210022802@my.xu.edu.ph>
+
+## 💻 Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,git,github,vscode)](https://skillicons.dev)
+
+## 🌱 Currently Exploring
+- 🚀 Learning Full Stack Web Development
+  - Exploring the ins and outs of React.
+  - Building server-side applications with Django or Express.js.
+
+## 🏆 Achievements
+- 🌟 Completed Git & GitHub Setup 2024
+- 🔭 I’m currently working on my final API project.
+
+Thanks for stopping by!
